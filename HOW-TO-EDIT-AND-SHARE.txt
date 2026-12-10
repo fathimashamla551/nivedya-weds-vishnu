@@ -1,0 +1,40 @@
+NIVEDYA WEDS VISHNU — WEDDING INVITATION
+=========================================
+
+WHAT'S IN THIS FOLDER
+  index.html   the invitation (you don't need to touch this)
+  config.js    ALL the text, date, venue, photo list, song and RSVP number
+  photos/      the couple's pictures (they hang as polaroids)
+  art/         the door and temple paintings, cut into pieces so they fit every phone
+  music/       put your song here (an .mp3 file)
+  thumb.jpg    preview picture
+
+CHANGE TEXT, DATE OR VENUE
+  Open config.js in any text editor (Notepad, TextEdit) and change the words
+  between the quotes. Save.
+
+ADD MORE PHOTOS
+  1. Copy the photo (JPG or PNG) into the photos folder, e.g. photos/first-trip.jpg
+  2. In config.js, add a line inside "photos: [ ... ]":
+       { src: "photos/first-trip.jpg", caption: "Our first trip" },
+  Keep photos under about 1500 px wide so the page loads fast on phones.
+  To change the big arch photo, change heroPhoto.
+
+ADD OR CHANGE THE SONG
+  1. Put your .mp3 in the music folder, e.g. music/kanne-kanniye.mp3
+  2. In config.js, set music.src to "music/kanne-kanniye.mp3"
+  The music starts when a guest taps the card open. A small gold button in the
+  bottom-right corner pauses it. If the file is missing, the button just hides.
+
+PUT IT ONLINE FOR FREE (no coding, about 2 minutes)
+  1. Go to https://app.netlify.com/drop
+  2. Drag this whole folder onto the page.
+  3. You get a link like https://something-123.netlify.app. Sign up (free) to
+     keep it permanently and rename it, e.g. nivedya-weds-vishnu.netlify.app
+  4. To update later: edit the files, then drag the folder onto your site's
+     "Deploys" page in Netlify.
+  Then share the link on WhatsApp or Instagram.
+
+GUESTS' MESSAGES ON THE LAST PAGE ("Best wishes")
+  Follow SETUP-MESSAGES-GOOGLE-SHEET.txt (about 5 minutes). Replies are saved
+  in your own Google Sheet and every guest sees the messages on the last page.

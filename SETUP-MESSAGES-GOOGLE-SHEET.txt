@@ -1,0 +1,38 @@
+SHOW GUESTS' MESSAGES ON THE LAST PAGE (free, about 5 minutes)
+==============================================================
+
+Wishes from the letter are saved in a Google Sheet on your own Google
+account, and the invitation shows the messages as "Best wishes" cards on the
+last page for every guest. 
+
+1. Go to sheets.google.com and create a new blank sheet.
+   Name it something like "Nivedya & Vishnu RSVPs".
+
+2. In the sheet, open the menu  Extensions → Apps Script.
+   Delete everything in the editor, then paste the whole contents of
+   wishes-google-sheet-script.gs (in this folder). Click the save icon.
+
+3. Click  Deploy → New deployment.
+   - Click the gear next to "Select type" and choose  Web app.
+   - Execute as:      Me
+   - Who has access:  Anyone
+   Click Deploy. Google asks you to authorise: choose your account,
+   then "Advanced" → "Go to ... (unsafe)" → Allow. (It's your own script.)
+
+4. Copy the "Web app" URL it shows. It looks like:
+   https://script.google.com/macros/s/AKfy..../exec
+
+5. Open config.js and paste it between the quotes of  sheetUrl: ""
+   Save, then upload the folder to Netlify again.
+
+That's it. Send yourself a test reply from the invitation; a row appears in
+the "Wishes" tab and the message shows on the last page.
+
+HIDE A MESSAGE
+  In the sheet, change that row's "Show on page" cell to FALSE.
+
+NOTES
+  - This works on the website you share (Netlify). The Claude preview link
+    can't connect to outside services, so it keeps its own storage.
+  - If you change the script later, use Deploy → Manage deployments → edit →
+    New version, so the same URL keeps working.
